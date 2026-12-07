@@ -1,8 +1,6 @@
 # EXPERIMENT--01-ALP-FOR-8086
-## Name :D.POOJA
-## Roll no : 212225040301
-## Date of experiment : 21.07.2026
-
+## Name :Jerowin Geo J A
+## Roll no : 212223100016
 
 
 
